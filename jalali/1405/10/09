@@ -64,8 +64,8 @@
       "board_registration": null,
       "board_aircraft": "B737-400",
       "first_seen": "2026-12-30T20:45:02+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:23:39+03:30",
       "history": []
     },
     "AXV7716": {
@@ -98,8 +98,8 @@
       "board_registration": null,
       "board_aircraft": "MD83",
       "first_seen": "2026-12-30T20:45:02+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:23:39+03:30",
       "history": []
     },
     "IRM4541": {
@@ -132,8 +132,8 @@
       "board_registration": null,
       "board_aircraft": "A340",
       "first_seen": "2026-12-30T20:45:02+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:23:39+03:30",
       "history": []
     },
     "IRB974": {
@@ -166,8 +166,8 @@
       "board_registration": null,
       "board_aircraft": "A320",
       "first_seen": "2026-12-30T20:45:02+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:23:39+03:30",
       "history": [
         {
           "at": "2026-12-30T21:39:37+03:30",
@@ -308,8 +308,8 @@
       "board_registration": null,
       "board_aircraft": "B737-400",
       "first_seen": "2026-12-30T20:45:02+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:23:39+03:30",
       "history": []
     },
     "AXV7717": {
@@ -341,8 +341,8 @@
       "board_registration": null,
       "board_aircraft": "MD83",
       "first_seen": "2026-12-30T20:45:02+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:23:39+03:30",
       "history": []
     },
     "IRM4540": {
@@ -374,8 +374,8 @@
       "board_registration": null,
       "board_aircraft": "A340",
       "first_seen": "2026-12-30T20:45:02+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:23:39+03:30",
       "history": [
         {
           "at": "2026-12-30T21:39:37+03:30",
@@ -441,8 +441,8 @@
       "board_registration": null,
       "board_aircraft": "A320",
       "first_seen": "2026-12-30T20:45:02+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:39:03+03:30",
+      "gone_at": "2026-12-31T02:23:39+03:30",
       "history": [
         {
           "at": "2026-12-30T22:39:03+03:30",
