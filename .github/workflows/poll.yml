@@ -1,0 +1,24 @@
+name: Poll Flight Board
+
+# Reads the board every 10 minutes and commits every change. GitHub only starts a few of the scheduled runs a
+# day, so nearly all runs are started through workflow_dispatch by a trigger outside GitHub. The steps are in
+# https://github.com/airpor-ir/archiver.
+on:
+  schedule:
+    - cron: "5-59/10 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+# A run that starts while the previous one is still going waits for it instead of racing on the push.
+concurrency:
+  group: poll
+  cancel-in-progress: false
+
+jobs:
+  poll:
+    uses: airpor-ir/archiver/.github/workflows/poll.yml@main
+    secrets: inherit

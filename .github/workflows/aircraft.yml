@@ -1,0 +1,20 @@
+name: Match Aircraft
+
+# Twice a day: gives the flights of the last days the aircraft that flew them. The steps are in
+# https://github.com/airpor-ir/archiver.
+on:
+  schedule:
+    - cron: "30 7 * * *"
+    - cron: "30 13 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: aircraft
+  cancel-in-progress: false
+
+jobs:
+  match:
+    uses: airpor-ir/archiver/.github/workflows/aircraft.yml@main

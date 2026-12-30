@@ -1,0 +1,26 @@
+name: Daily Build
+
+# Once a day, after midnight in Tehran: rebuilds the monthly full files, publishes the release files and
+# refreshes the data branch. The steps are in https://github.com/airpor-ir/archiver.
+on:
+  schedule:
+    - cron: "55 20 * * *"
+  workflow_dispatch:
+    inputs:
+      force_release:
+        type: boolean
+        description: "Publish a release even if the full files did not change"
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily
+  cancel-in-progress: false
+
+jobs:
+  build:
+    uses: airpor-ir/archiver/.github/workflows/daily.yml@main
+    with:
+      force_release: ${{ inputs.force_release || false }}

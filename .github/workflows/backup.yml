@@ -1,0 +1,34 @@
+name: Backup
+
+# Copies the archive outside GitHub: weekly to Software Heritage and the Internet Archive, monthly to Zenodo
+# (see the Backups section of the README). The steps are in https://github.com/airpor-ir/archiver.
+on:
+  schedule:
+    - cron: "15 1 * * 1" # weekly
+    - cron: "15 5 2 * *" # monthly
+  workflow_dispatch:
+    inputs:
+      target:
+        type: choice
+        description: "Where to send a copy"
+        options: [all, software-heritage, internet-archive, zenodo]
+        default: all
+      zenodo_create:
+        type: boolean
+        description: "Zenodo: publish a new record from .zenodo.json (only when ZENODO_DEPOSITION_ID is not set)"
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: backup
+  cancel-in-progress: false
+
+jobs:
+  backup:
+    uses: airpor-ir/archiver/.github/workflows/backup.yml@main
+    with:
+      target: ${{ inputs.target || (github.event.schedule == '15 5 2 * *' && 'zenodo' || 'weekly') }}
+      zenodo_create: ${{ inputs.zenodo_create || false }}
+    secrets: inherit
