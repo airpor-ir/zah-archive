@@ -148,16 +148,19 @@
       },
       "flight_type": "domestic",
       "scheduled": "2026-12-30T22:00:00",
-      "estimated": "2026-12-30T22:00:00",
-      "actual": null,
-      "dispatch_status": null,
+      "estimated": null,
+      "actual": "2026-12-30T22:00:00",
+      "dispatch_status": {
+        "en": "Arrived",
+        "fa": "نشست"
+      },
       "remark": {
-        "en": "Arrival Announced",
-        "fa": "اعلام ورود"
+        "en": "Baggage Claim",
+        "fa": "دریافت بار"
       },
       "board_status": {
         "en": null,
-        "fa": "اعلام ورود"
+        "fa": "نشست22:00 | دریافت بار"
       },
       "belt": null,
       "board_registration": null,
@@ -198,6 +201,46 @@
               }
             ]
           }
+        },
+        {
+          "at": "2026-12-30T22:39:03+03:30",
+          "changes": {
+            "estimated": [
+              "2026-12-30T22:00:00",
+              null
+            ],
+            "actual": [
+              null,
+              "2026-12-30T22:00:00"
+            ],
+            "dispatch_status": [
+              null,
+              {
+                "en": "Arrived",
+                "fa": "نشست"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Arrival Announced",
+                "fa": "اعلام ورود"
+              },
+              {
+                "en": "Baggage Claim",
+                "fa": "دریافت بار"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "اعلام ورود"
+              },
+              {
+                "en": null,
+                "fa": "نشست22:00 | دریافت بار"
+              }
+            ]
+          }
         }
       ]
     }
@@ -232,8 +275,8 @@
       "board_registration": null,
       "board_aircraft": "B737-400",
       "first_seen": "2026-12-30T20:45:02+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T21:39:37+03:30",
+      "gone_at": "2026-12-30T22:39:03+03:30",
       "history": []
     },
     "IRC851": {
@@ -383,24 +426,58 @@
       "scheduled": "2026-12-30T23:00:00",
       "estimated": null,
       "actual": null,
-      "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+      "dispatch_status": null,
+      "remark": {
+        "en": "Check-in Now",
+        "fa": "پذیرش مسافر"
       },
-      "remark": null,
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "ورود به سالن بازرسی | پذیرش مسافر"
       },
       "gate": null,
-      "check_in_text": null,
+      "check_in_text": "4-5",
       "id_control": null,
       "board_registration": null,
       "board_aircraft": "A320",
       "first_seen": "2026-12-30T20:45:02+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-30T22:39:03+03:30",
+          "changes": {
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              null
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Check-in Now",
+                "fa": "پذیرش مسافر"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "ورود به سالن بازرسی | پذیرش مسافر"
+              }
+            ],
+            "check_in_text": [
+              null,
+              "4-5"
+            ]
+          }
+        }
+      ]
     }
   }
 }
