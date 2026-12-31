@@ -145,8 +145,8 @@
       "board_registration": null,
       "board_aircraft": "B737-400",
       "first_seen": "2026-12-30T20:45:02+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-31T08:42:09+03:30",
+      "gone_at": "2026-12-31T08:52:12+03:30",
       "history": []
     },
     "SJT8673": {
@@ -334,8 +334,8 @@
       "board_registration": null,
       "board_aircraft": "B737-400",
       "first_seen": "2026-12-30T20:45:02+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-31T08:42:09+03:30",
+      "gone_at": "2026-12-31T08:52:12+03:30",
       "history": []
     },
     "SJT8671": {
