@@ -353,12 +353,12 @@
         "fa": "نشست"
       },
       "remark": {
-        "en": "Baggage Claim",
-        "fa": "دریافت بار"
+        "en": "Baggage Claim Closed",
+        "fa": "پایان دریافت بار"
       },
       "board_status": {
         "en": null,
-        "fa": "نشست21:35 | دریافت بار"
+        "fa": "نشست21:35 | پایان دریافت بار"
       },
       "belt": null,
       "board_registration": null,
@@ -436,6 +436,31 @@
               {
                 "en": null,
                 "fa": "نشست21:35 | دریافت بار"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T22:41:38+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Baggage Claim",
+                "fa": "دریافت بار"
+              },
+              {
+                "en": "Baggage Claim Closed",
+                "fa": "پایان دریافت بار"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "نشست21:35 | دریافت بار"
+              },
+              {
+                "en": null,
+                "fa": "نشست21:35 | پایان دریافت بار"
               }
             ]
           }
@@ -902,12 +927,12 @@
       "actual": null,
       "dispatch_status": null,
       "remark": {
-        "en": "Check-in Now",
-        "fa": "پذیرش مسافر"
+        "en": "Boarding",
+        "fa": "در حال سوار شدن"
       },
       "board_status": {
         "en": null,
-        "fa": "پذیرش مسافر"
+        "fa": "پذیرش مسافر | در حال سوار شدن"
       },
       "gate": null,
       "check_in_text": "4-5",
@@ -948,6 +973,31 @@
             "check_in_text": [
               null,
               "4-5"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T22:41:38+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Check-in Now",
+                "fa": "پذیرش مسافر"
+              },
+              {
+                "en": "Boarding",
+                "fa": "در حال سوار شدن"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "پذیرش مسافر"
+              },
+              {
+                "en": null,
+                "fa": "پذیرش مسافر | در حال سوار شدن"
+              }
             ]
           }
         }
