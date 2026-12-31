@@ -650,12 +650,12 @@
       "actual": null,
       "dispatch_status": null,
       "remark": {
-        "en": "Boarding",
-        "fa": "در حال سوار شدن"
+        "en": "Ready to Depart",
+        "fa": "آماده پرواز"
       },
       "board_status": {
         "en": null,
-        "fa": "در حال سوار شدن"
+        "fa": "آماده پرواز"
       },
       "gate": null,
       "check_in_text": "3",
@@ -745,6 +745,31 @@
               {
                 "en": null,
                 "fa": "در حال سوار شدن"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T14:32:28+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Boarding",
+                "fa": "در حال سوار شدن"
+              },
+              {
+                "en": "Ready to Depart",
+                "fa": "آماده پرواز"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "در حال سوار شدن"
+              },
+              {
+                "en": null,
+                "fa": "آماده پرواز"
               }
             ]
           }
