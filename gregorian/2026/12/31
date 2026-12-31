@@ -123,6 +123,37 @@
       "last_seen": null,
       "gone_at": null,
       "history": []
+    },
+    "IRB974": {
+      "flight_number": "IRB974",
+      "airline": {
+        "en": "Iran Airtour",
+        "fa": "ایران ایرتور"
+      },
+      "airport": {
+        "en": "Tehran",
+        "fa": "تهران"
+      },
+      "flight_type": "domestic",
+      "scheduled": "2026-12-31T21:40:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "طبق برنامه"
+      },
+      "remark": null,
+      "board_status": {
+        "en": null,
+        "fa": "طبق برنامه"
+      },
+      "belt": null,
+      "board_registration": null,
+      "board_aircraft": "A320",
+      "first_seen": "2026-12-31T03:42:13+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
     }
   },
   "departures": {
