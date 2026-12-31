@@ -171,8 +171,8 @@
       "board_registration": null,
       "board_aircraft": "RJ85",
       "first_seen": "2026-12-30T20:45:02+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-31T21:21:32+03:30",
+      "gone_at": "2026-12-31T21:31:36+03:30",
       "history": [
         {
           "at": "2026-12-31T07:02:10+03:30",
