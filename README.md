@@ -190,6 +190,8 @@ to save as `ZENODO_DEPOSITION_ID`.
 - **The data is what the board shows.** Nothing is corrected, except as said here.
 - **The board is a window** from about 12 hours back to 18 hours ahead. A flight stays on it for hours after it is done,
   so `gone_at` does not say when it left.
+- **The day before is cleared after midnight.** A flight that is still delayed then leaves the board without a
+  final status, so its last status here can be `Delayed` or `On Time` although it flew.
 - **Dates come from the weekday.** The board's own date column is wrong for tomorrow's flights and for international
   ones, so a flight's date is worked out from the weekday the board shows next to its scheduled time.
 - **The board does not number its flights**, so `id` is the flight number, with `-2`, `-3` and so on for further
