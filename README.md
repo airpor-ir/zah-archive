@@ -133,10 +133,16 @@ as gone, since the site may have answered with part of the board. The next readi
 
 Every night (after 00:10 Tehran time) the daily workflow publishes these release files, if there were flights:
 
-- `flights.csv`: one row per flight, in its last state, with its aircraft where it is known
+- `flights.csv`: one row per flight, in its last state
 - `changes.csv`: one row per changed value (`direction, id, date, flight_number, at, field, from, to`)
+- `aircraft.csv`: one row per flight whose aircraft is known (`direction, id, date, flight_number, registration,
+  aircraft_type, icao24, tracked_from, tracked_to, sources`; several `sources` are separated by `;`). It is a file of its
+  own because it has [other licenses](#license)
 - `{calendar}_all.min.json`, `{calendar}_31days.min.json` and `{calendar}_7days.min.json`: every day, the last 31 days and
   the last 7 days, keyed by date
+
+All airports in one table, as CSV and Parquet: the
+[dataset](https://github.com/airpor-ir/archiver/tree/main/dataset) of all archives.
 
 `{calendar}` is `gregorian` or `jalali`. Only the 10 newest releases are kept, so always ask for the latest one:
 
@@ -210,8 +216,11 @@ tests and how to run it. This README and the workflows are written from its temp
 
 ## License
 
-The code is under the MIT license. The flight data is published by the airport. The aircraft data comes from the
-boards, from [adsb.lol](https://www.adsb.lol/) under the
-[Open Database License](https://opendatacommons.org/licenses/odbl/1-0/), and from
-[Flightradar24](https://www.flightradar24.com/) under its own terms. The `sources` of each aircraft say which. This project
-is not affiliated with the airport.
+- **Code:** MIT.
+- **Flight board data:** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The flights are published by the airport;
+  the license covers this compilation of them, by Pourya Erfanzadeh, and gives no rights that belong to the airport.
+- **Aircraft data** (the `aircraft` directory and `aircraft.csv`): **not CC BY**. It has the terms of its `sources`:
+  [adsb.lol](https://www.adsb.lol/) is under the [Open Database License](https://opendatacommons.org/licenses/odbl/1-0/),
+  [Flightradar24](https://www.flightradar24.com/) has its own terms, and `board THR` is from Mehrabad's board.
+
+This project is not affiliated with the airport.
