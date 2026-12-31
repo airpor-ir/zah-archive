@@ -2,10 +2,8 @@ name: Backup
 
 # Copies the archive outside GitHub: weekly to Software Heritage, monthly to Zenodo (see the Backups section
 # of the README). The steps are in https://github.com/airpor-ir/archiver.
+# The trigger in https://github.com/airpor-ir/archiver starts it; its timetable says when.
 on:
-  schedule:
-    - cron: "15 1 * * 1" # weekly
-    - cron: "15 5 2 * *" # monthly
   workflow_dispatch:
     inputs:
       target:
@@ -29,6 +27,6 @@ jobs:
   backup:
     uses: airpor-ir/archiver/.github/workflows/backup.yml@main
     with:
-      target: ${{ inputs.target || (github.event.schedule == '15 5 2 * *' && 'zenodo' || 'weekly') }}
+      target: ${{ inputs.target }}
       zenodo_create: ${{ inputs.zenodo_create || false }}
     secrets: inherit

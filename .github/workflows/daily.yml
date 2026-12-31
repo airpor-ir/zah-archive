@@ -2,9 +2,8 @@ name: Daily Build
 
 # Once a day, after midnight in Tehran: rebuilds the monthly full files, publishes the release files and
 # refreshes the data branch. The steps are in https://github.com/airpor-ir/archiver.
+# The trigger in https://github.com/airpor-ir/archiver starts it; its timetable says when.
 on:
-  schedule:
-    - cron: "55 20 * * *"
   workflow_dispatch:
     inputs:
       force_release:

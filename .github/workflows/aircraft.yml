@@ -2,10 +2,8 @@ name: Match Aircraft
 
 # Twice a day: gives the flights of the last days the aircraft that flew them. The steps are in
 # https://github.com/airpor-ir/archiver.
+# The trigger in https://github.com/airpor-ir/archiver starts it; its timetable says when.
 on:
-  schedule:
-    - cron: "30 7 * * *"
-    - cron: "30 13 * * *"
   workflow_dispatch:
 
 permissions:
