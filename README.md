@@ -181,8 +181,8 @@ flights['delay'] = flights['actual'] - flights['scheduled']
 | Where | When | What | Needs |
 |---|---|---|---|
 | [Software Heritage](https://archive.softwareheritage.org/browse/origin/?origin_url=https://github.com/airpor-ir/zah-archive) | weekly | the git repository with its full history | nothing |
-| [Internet Archive](https://archive.org/search?query=identifier%3Azah-flight-board-archive-%2A) | weekly | a snapshot as its own item, `zah-flight-board-archive-{YYYYMMDD}` | the `IA_ACCESS_KEY` and `IA_SECRET_KEY` secrets |
-| Zenodo | monthly | the same snapshot as a new version of one record | the `ZENODO_TOKEN` secret and the `ZENODO_DEPOSITION_ID` variable |
+| [Internet Archive](https://archive.org/search?query=identifier%3Airan-flight-boards-%2A) | weekly | all archives in one item, `iran-flight-boards-{YYYYMMDD}`, with a git bundle of each | nothing here; [airpor-ir/archiver](https://github.com/airpor-ir/archiver) sends it |
+| Zenodo | monthly | a snapshot as a new version of one record | the `ZENODO_TOKEN` secret and the `ZENODO_DEPOSITION_ID` variable |
 
 A snapshot holds `zah-archive.zip` (the repository), `zah-archive.bundle` (a git bundle with the full history), the release
 files, `SHA256SUMS` and `snapshot.json`. A target whose secrets are not set is skipped with a warning on the run's

@@ -1,7 +1,7 @@
 name: Backup
 
-# Copies the archive outside GitHub: weekly to Software Heritage and the Internet Archive, monthly to Zenodo
-# (see the Backups section of the README). The steps are in https://github.com/airpor-ir/archiver.
+# Copies the archive outside GitHub: weekly to Software Heritage, monthly to Zenodo (see the Backups section
+# of the README). The steps are in https://github.com/airpor-ir/archiver.
 on:
   schedule:
     - cron: "15 1 * * 1" # weekly
@@ -11,7 +11,7 @@ on:
       target:
         type: choice
         description: "Where to send a copy"
-        options: [all, software-heritage, internet-archive, zenodo]
+        options: [all, software-heritage, zenodo]
         default: all
       zenodo_create:
         type: boolean
