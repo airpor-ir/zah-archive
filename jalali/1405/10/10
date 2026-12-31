@@ -18,10 +18,13 @@
         "en": "Arrived",
         "fa": "نشست"
       },
-      "remark": null,
+      "remark": {
+        "en": "Baggage Claim",
+        "fa": "دریافت بار"
+      },
       "board_status": {
         "en": null,
-        "fa": "نشست09:35"
+        "fa": "نشست09:35 | دریافت بار"
       },
       "belt": null,
       "board_registration": null,
@@ -88,6 +91,28 @@
               {
                 "en": null,
                 "fa": "نشست09:35"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T09:52:09+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Baggage Claim",
+                "fa": "دریافت بار"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "نشست09:35"
+              },
+              {
+                "en": null,
+                "fa": "نشست09:35 | دریافت بار"
               }
             ]
           }
@@ -262,12 +287,12 @@
       "actual": null,
       "dispatch_status": null,
       "remark": {
-        "en": "Check-in Now",
-        "fa": "پذیرش مسافر"
+        "en": "Check-in Closed",
+        "fa": "پایان پذیرش مسافر"
       },
       "board_status": {
         "en": null,
-        "fa": "پذیرش مسافر"
+        "fa": "پایان پذیرش مسافر"
       },
       "gate": null,
       "check_in_text": "3",
@@ -308,6 +333,31 @@
             "check_in_text": [
               null,
               "3"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T09:52:09+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Check-in Now",
+                "fa": "پذیرش مسافر"
+              },
+              {
+                "en": "Check-in Closed",
+                "fa": "پایان پذیرش مسافر"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "پذیرش مسافر"
+              },
+              {
+                "en": null,
+                "fa": "پایان پذیرش مسافر"
+              }
             ]
           }
         }
