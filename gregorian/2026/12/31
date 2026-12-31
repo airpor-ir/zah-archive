@@ -12,16 +12,16 @@
       },
       "flight_type": "domestic",
       "scheduled": "2026-12-31T09:00:00",
-      "estimated": null,
+      "estimated": "2026-12-31T09:35:00",
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+        "en": "Delayed",
+        "fa": "تاخیردارد"
       },
       "remark": null,
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "تاخیردارد09:35"
       },
       "belt": null,
       "board_registration": null,
@@ -29,7 +29,37 @@
       "first_seen": "2026-12-30T20:45:02+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-31T08:12:10+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-31T09:35:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": "Delayed",
+                "fa": "تاخیردارد"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "تاخیردارد09:35"
+              }
+            ]
+          }
+        }
+      ]
     },
     "HH6279": {
       "flight_number": "HH6279",
