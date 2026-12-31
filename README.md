@@ -1,5 +1,12 @@
 # ZAH Flight Board Archive
 
+[![Board readings](https://github.com/airpor-ir/zah-archive/actions/workflows/poll.yml/badge.svg?branch=main)](https://github.com/airpor-ir/zah-archive/actions/workflows/poll.yml)
+[![Last reading](https://img.shields.io/github/last-commit/airpor-ir/zah-archive?path=readings&label=last%20reading)](https://github.com/airpor-ir/zah-archive/commits/main/readings)
+[![All airports on Hugging Face](https://img.shields.io/badge/Hugging%20Face-all%20airports-FFD21E?logo=huggingface)](https://huggingface.co/datasets/P14H/iran-flight-boards)
+[![All airports on Kaggle](https://img.shields.io/badge/Kaggle-all%20airports-20BEFF?logo=kaggle)](https://www.kaggle.com/datasets/erfanzadeh/iran-flight-boards)
+[![Board data: CC BY 4.0](https://img.shields.io/badge/board%20data-CC%20BY%204.0-lightgrey)](#license)
+[![Code: MIT](https://img.shields.io/badge/code-MIT-blue)](LICENSE)
+
 This repository archives the flight board of Zahedan International Airport (ZAH, OIZH), Iran, as published at
 [https://fids.airport.ir/109/](https://fids.airport.ir/109/). A GitHub Actions workflow reads the board every 10 minutes and commits every change.
 
@@ -142,7 +149,9 @@ Every night (after 00:10 Tehran time) the daily workflow publishes these release
   the last 7 days, keyed by date
 
 All airports in one table, as CSV and Parquet: the
-[dataset](https://github.com/airpor-ir/archiver/tree/main/dataset) of all archives.
+[dataset](https://github.com/airpor-ir/archiver/tree/main/dataset) of all archives, which is also on
+[Hugging Face](https://huggingface.co/datasets/P14H/iran-flight-boards) and
+[Kaggle](https://www.kaggle.com/datasets/erfanzadeh/iran-flight-boards).
 
 `{calendar}` is `gregorian` or `jalali`. Only the 10 newest releases are kept, so always ask for the latest one:
 
