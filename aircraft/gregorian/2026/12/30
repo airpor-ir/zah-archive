@@ -1,0 +1,116 @@
+{
+  "arrivals": {
+    "IRC850": {
+      "flight_number": "IRC850",
+      "registration": "EP-APQ",
+      "type": "B734",
+      "icao24": "730611",
+      "tracked_from": "2026-12-30T07:29:38+03:30",
+      "tracked_to": "2026-12-30T07:29:38+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
+    "IRC853": {
+      "flight_number": "IRC853",
+      "registration": "EP-APQ",
+      "type": "B734",
+      "icao24": "730611",
+      "tracked_from": "2026-12-30T13:08:24+03:30",
+      "tracked_to": "2026-12-30T13:08:24+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
+    "AXV7716": {
+      "flight_number": "AXV7716",
+      "registration": "EP-SAP",
+      "type": null,
+      "icao24": "734c30",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "IRM4541": {
+      "flight_number": "IRM4541",
+      "registration": "EP-MJC",
+      "type": null,
+      "icao24": "733543",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "IRB974": {
+      "flight_number": "IRB974",
+      "registration": "EP-MDQ",
+      "type": null,
+      "icao24": "733491",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    }
+  },
+  "departures": {
+    "IRC852": {
+      "flight_number": "IRC852",
+      "registration": "EP-APQ",
+      "type": "B734",
+      "icao24": "730611",
+      "tracked_from": "2026-12-30T11:03:07+03:30",
+      "tracked_to": "2026-12-30T11:03:07+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
+    "IRC851": {
+      "flight_number": "IRC851",
+      "registration": "EP-APQ",
+      "type": null,
+      "icao24": "730611",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "AXV7717": {
+      "flight_number": "AXV7717",
+      "registration": "EP-SAP",
+      "type": null,
+      "icao24": "734c30",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "IRM4540": {
+      "flight_number": "IRM4540",
+      "registration": "EP-MJC",
+      "type": null,
+      "icao24": "733543",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "IRB975": {
+      "flight_number": "IRB975",
+      "registration": "EP-MDQ",
+      "type": null,
+      "icao24": "733491",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    }
+  }
+}

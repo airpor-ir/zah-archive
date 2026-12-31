@@ -1,0 +1,28 @@
+{
+  "arrivals": {
+    "SJT8670": {
+      "flight_number": "SJT8670",
+      "registration": "EP-JEK",
+      "type": null,
+      "icao24": "7328ab",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    }
+  },
+  "departures": {
+    "SJT8671": {
+      "flight_number": "SJT8671",
+      "registration": "EP-JEK",
+      "type": null,
+      "icao24": "7328ab",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    }
+  }
+}
