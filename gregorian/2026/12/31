@@ -244,16 +244,16 @@
       },
       "flight_type": "domestic",
       "scheduled": "2026-12-31T13:45:00",
-      "estimated": null,
+      "estimated": "2026-12-31T13:45:00",
       "actual": null,
-      "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+      "dispatch_status": null,
+      "remark": {
+        "en": "Arrival Announced",
+        "fa": "اعلام ورود"
       },
-      "remark": null,
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "اعلام ورود"
       },
       "belt": null,
       "board_registration": null,
@@ -261,7 +261,41 @@
       "first_seen": "2026-12-30T20:45:02+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-31T12:52:09+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-31T13:45:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              null
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Arrival Announced",
+                "fa": "اعلام ورود"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "اعلام ورود"
+              }
+            ]
+          }
+        }
+      ]
     },
     "IRB974": {
       "flight_number": "IRB974",
