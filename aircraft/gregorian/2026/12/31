@@ -10,6 +10,17 @@
       "sources": [
         "board THR"
       ]
+    },
+    "IRB974": {
+      "flight_number": "IRB974",
+      "registration": "EP-MDQ",
+      "type": null,
+      "icao24": "733491",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
     }
   },
   "departures": {
@@ -22,6 +33,17 @@
       "tracked_to": null,
       "sources": [
         "board THR"
+      ]
+    },
+    "IRB975": {
+      "flight_number": "IRB975",
+      "registration": "EP-MDQ",
+      "type": "A320",
+      "icao24": "733491",
+      "tracked_from": "2027-01-01T00:21:32+03:30",
+      "tracked_to": "2027-01-01T00:53:34+03:30",
+      "sources": [
+        "flightradar24"
       ]
     }
   }

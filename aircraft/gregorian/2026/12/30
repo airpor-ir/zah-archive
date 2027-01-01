@@ -104,12 +104,13 @@
     "IRB975": {
       "flight_number": "IRB975",
       "registration": "EP-MDQ",
-      "type": null,
+      "type": "A320",
       "icao24": "733491",
-      "tracked_from": null,
-      "tracked_to": null,
+      "tracked_from": "2026-12-30T23:08:00+03:30",
+      "tracked_to": "2026-12-31T00:50:53+03:30",
       "sources": [
-        "board THR"
+        "board THR",
+        "flightradar24"
       ]
     }
   }
