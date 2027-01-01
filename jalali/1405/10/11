@@ -368,15 +368,18 @@
       "flight_type": "domestic",
       "scheduled": "2027-01-01T17:30:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2027-01-01T17:20:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+        "en": "Arrived",
+        "fa": "نشست"
       },
-      "remark": null,
+      "remark": {
+        "en": "Baggage Claim",
+        "fa": "دریافت بار"
+      },
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "نشست17:20 | دریافت بار"
       },
       "belt": null,
       "board_registration": null,
@@ -384,7 +387,44 @@
       "first_seen": "2027-01-01T01:01:34+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2027-01-01T18:11:30+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2027-01-01T17:20:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": "Arrived",
+                "fa": "نشست"
+              }
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Baggage Claim",
+                "fa": "دریافت بار"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "نشست17:20 | دریافت بار"
+              }
+            ]
+          }
+        }
+      ]
     },
     "IRB974": {
       "flight_number": "IRB974",
@@ -772,24 +812,58 @@
       "scheduled": "2027-01-01T18:30:00",
       "estimated": null,
       "actual": null,
-      "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+      "dispatch_status": null,
+      "remark": {
+        "en": "Check-in Now",
+        "fa": "پذیرش مسافر"
       },
-      "remark": null,
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "ورود به سالن بازرسی | پذیرش مسافر"
       },
       "gate": null,
-      "check_in_text": null,
+      "check_in_text": "3",
       "id_control": null,
       "board_registration": null,
       "board_aircraft": "737",
       "first_seen": "2027-01-01T01:01:34+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2027-01-01T18:11:30+03:30",
+          "changes": {
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              null
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Check-in Now",
+                "fa": "پذیرش مسافر"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "ورود به سالن بازرسی | پذیرش مسافر"
+              }
+            ],
+            "check_in_text": [
+              null,
+              "3"
+            ]
+          }
+        }
+      ]
     },
     "IRB975": {
       "flight_number": "IRB975",

@@ -32,5 +32,39 @@
       "history": []
     }
   },
-  "departures": {}
+  "departures": {
+    "IRC852": {
+      "flight_number": "IRC852",
+      "airline": {
+        "en": "Iran Aseman Airlines",
+        "fa": "آسمان"
+      },
+      "airport": {
+        "en": "Mashhad",
+        "fa": "مشهد"
+      },
+      "flight_type": "domestic",
+      "scheduled": "2027-01-02T10:10:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "طبق برنامه"
+      },
+      "remark": null,
+      "board_status": {
+        "en": null,
+        "fa": "طبق برنامه"
+      },
+      "gate": null,
+      "check_in_text": null,
+      "id_control": null,
+      "board_registration": null,
+      "board_aircraft": "737",
+      "first_seen": "2027-01-01T18:11:30+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    }
+  }
 }
