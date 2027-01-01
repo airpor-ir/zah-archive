@@ -61,6 +61,37 @@
       "last_seen": null,
       "gone_at": null,
       "history": []
+    },
+    "IRM1071": {
+      "flight_number": "IRM1071",
+      "airline": {
+        "en": "Mahan Air",
+        "fa": "ماهان"
+      },
+      "airport": {
+        "en": "Tehran",
+        "fa": "تهران"
+      },
+      "flight_type": "domestic",
+      "scheduled": "2027-01-02T19:10:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "طبق برنامه"
+      },
+      "remark": null,
+      "board_status": {
+        "en": null,
+        "fa": "طبق برنامه"
+      },
+      "belt": null,
+      "board_registration": null,
+      "board_aircraft": "A340",
+      "first_seen": "2027-01-02T01:31:34+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
     }
   },
   "departures": {
