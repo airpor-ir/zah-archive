@@ -1010,12 +1010,12 @@
       "actual": null,
       "dispatch_status": null,
       "remark": {
-        "en": "Check-in Now",
-        "fa": "پذیرش مسافر"
+        "en": "Check-in Closed",
+        "fa": "پایان پذیرش مسافر"
       },
       "board_status": {
         "en": null,
-        "fa": "پذیرش مسافر"
+        "fa": "پایان پذیرش مسافر"
       },
       "gate": null,
       "check_in_text": "4-5",
@@ -1056,6 +1056,31 @@
             "check_in_text": [
               null,
               "4-5"
+            ]
+          }
+        },
+        {
+          "at": "2027-01-01T21:21:33+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Check-in Now",
+                "fa": "پذیرش مسافر"
+              },
+              {
+                "en": "Check-in Closed",
+                "fa": "پایان پذیرش مسافر"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "پذیرش مسافر"
+              },
+              {
+                "en": null,
+                "fa": "پایان پذیرش مسافر"
+              }
             ]
           }
         }
