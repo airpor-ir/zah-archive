@@ -101,7 +101,7 @@
       "board_registration": null,
       "board_aircraft": "EMB145",
       "first_seen": "2026-12-31T15:42:22+03:30",
-      "last_seen": null,
+      "last_seen": "2027-01-01T21:21:33+03:30",
       "gone_at": null,
       "history": [
         {
@@ -172,7 +172,7 @@
       "board_registration": null,
       "board_aircraft": "100",
       "first_seen": "2026-12-31T17:41:30+03:30",
-      "last_seen": null,
+      "last_seen": "2027-01-01T21:21:33+03:30",
       "gone_at": null,
       "history": [
         {
@@ -243,7 +243,7 @@
       "board_registration": null,
       "board_aircraft": "EMB145",
       "first_seen": "2026-12-31T18:21:38+03:30",
-      "last_seen": null,
+      "last_seen": "2027-01-01T21:21:33+03:30",
       "gone_at": null,
       "history": [
         {
@@ -314,7 +314,7 @@
       "board_registration": null,
       "board_aircraft": "EMB145",
       "first_seen": "2026-12-31T20:31:35+03:30",
-      "last_seen": null,
+      "last_seen": "2027-01-01T21:21:33+03:30",
       "gone_at": null,
       "history": [
         {
@@ -385,7 +385,7 @@
       "board_registration": null,
       "board_aircraft": "737",
       "first_seen": "2027-01-01T01:01:34+03:30",
-      "last_seen": null,
+      "last_seen": "2027-01-01T21:21:33+03:30",
       "gone_at": null,
       "history": [
         {
@@ -478,7 +478,7 @@
       "board_registration": null,
       "board_aircraft": "A320",
       "first_seen": "2027-01-01T15:51:33+03:30",
-      "last_seen": null,
+      "last_seen": "2027-01-01T21:21:33+03:30",
       "gone_at": null,
       "history": [
         {
@@ -651,7 +651,7 @@
       "board_registration": null,
       "board_aircraft": "EMB145",
       "first_seen": "2026-12-31T16:21:36+03:30",
-      "last_seen": null,
+      "last_seen": "2027-01-01T21:21:33+03:30",
       "gone_at": null,
       "history": [
         {
@@ -718,7 +718,7 @@
       "board_registration": null,
       "board_aircraft": "100",
       "first_seen": "2026-12-31T18:21:38+03:30",
-      "last_seen": null,
+      "last_seen": "2027-01-01T21:21:33+03:30",
       "gone_at": null,
       "history": [
         {
@@ -789,7 +789,7 @@
       "board_registration": null,
       "board_aircraft": "CRJ200",
       "first_seen": "2026-12-31T19:01:47+03:30",
-      "last_seen": null,
+      "last_seen": "2027-01-01T21:21:33+03:30",
       "gone_at": null,
       "history": [
         {
@@ -856,7 +856,7 @@
       "board_registration": null,
       "board_aircraft": "EMB145",
       "first_seen": "2026-12-31T21:11:34+03:30",
-      "last_seen": null,
+      "last_seen": "2027-01-01T21:21:33+03:30",
       "gone_at": null,
       "history": [
         {
@@ -923,7 +923,7 @@
       "board_registration": null,
       "board_aircraft": "737",
       "first_seen": "2027-01-01T01:01:34+03:30",
-      "last_seen": null,
+      "last_seen": "2027-01-01T21:21:33+03:30",
       "gone_at": null,
       "history": [
         {
@@ -1023,7 +1023,7 @@
       "board_registration": null,
       "board_aircraft": "A320",
       "first_seen": "2027-01-01T15:51:33+03:30",
-      "last_seen": null,
+      "last_seen": "2027-01-01T21:21:33+03:30",
       "gone_at": null,
       "history": [
         {
