@@ -463,16 +463,16 @@
       },
       "flight_type": "domestic",
       "scheduled": "2027-01-01T21:10:00",
-      "estimated": "2027-01-01T21:00:00",
-      "actual": null,
-      "dispatch_status": null,
-      "remark": {
-        "en": "Arrival Announced",
-        "fa": "اعلام ورود"
+      "estimated": null,
+      "actual": "2027-01-01T20:40:00",
+      "dispatch_status": {
+        "en": "Arrived",
+        "fa": "نشست"
       },
+      "remark": null,
       "board_status": {
         "en": null,
-        "fa": "اعلام ورود"
+        "fa": "نشست20:40"
       },
       "belt": null,
       "board_registration": null,
@@ -513,6 +513,43 @@
               }
             ]
           }
+        },
+        {
+          "at": "2027-01-01T20:51:31+03:30",
+          "changes": {
+            "estimated": [
+              "2027-01-01T21:00:00",
+              null
+            ],
+            "actual": [
+              null,
+              "2027-01-01T20:40:00"
+            ],
+            "dispatch_status": [
+              null,
+              {
+                "en": "Arrived",
+                "fa": "نشست"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Arrival Announced",
+                "fa": "اعلام ورود"
+              },
+              null
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "اعلام ورود"
+              },
+              {
+                "en": null,
+                "fa": "نشست20:40"
+              }
+            ]
+          }
         }
       ]
     }
@@ -547,8 +584,8 @@
       "board_registration": null,
       "board_aircraft": "CRJ200",
       "first_seen": "2026-12-31T14:22:12+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2027-01-01T20:11:33+03:30",
+      "gone_at": "2027-01-01T20:51:31+03:30",
       "history": [
         {
           "at": "2027-01-01T15:51:33+03:30",
@@ -971,24 +1008,58 @@
       "scheduled": "2027-01-01T22:05:00",
       "estimated": null,
       "actual": null,
-      "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+      "dispatch_status": null,
+      "remark": {
+        "en": "Check-in Now",
+        "fa": "پذیرش مسافر"
       },
-      "remark": null,
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "پذیرش مسافر"
       },
       "gate": null,
-      "check_in_text": null,
+      "check_in_text": "4-5",
       "id_control": null,
       "board_registration": null,
       "board_aircraft": "A320",
       "first_seen": "2027-01-01T15:51:33+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2027-01-01T20:51:31+03:30",
+          "changes": {
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              null
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Check-in Now",
+                "fa": "پذیرش مسافر"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "پذیرش مسافر"
+              }
+            ],
+            "check_in_text": [
+              null,
+              "4-5"
+            ]
+          }
+        }
+      ]
     }
   }
 }
