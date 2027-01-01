@@ -1,0 +1,50 @@
+{
+  "arrivals": {
+    "SJT8670": {
+      "flight_number": "SJT8670",
+      "registration": "EP-JEK",
+      "type": null,
+      "icao24": "7328ab",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "IRA3498": {
+      "flight_number": "IRA3498",
+      "registration": "EP-CFR",
+      "type": null,
+      "icao24": "730cd2",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    }
+  },
+  "departures": {
+    "IRA3499": {
+      "flight_number": "IRA3499",
+      "registration": "EP-CFR",
+      "type": null,
+      "icao24": "730cd2",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "SJT8671": {
+      "flight_number": "SJT8671",
+      "registration": "EP-JEK",
+      "type": null,
+      "icao24": "7328ab",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    }
+  }
+}
